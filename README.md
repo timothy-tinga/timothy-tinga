@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Timothy Chenenje 👋
 
-<!--
-**timothy-tinga/timothy-tinga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **First Year Diploma in ICT Student** at The Eldoret National Polytechnic (TENP)  
+☁️ **Cloud Computing Enthusiast** | 🐍 **Python & Web Developer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏆 Certifications & Achievements
+
+- **HCIA-Cloud Computing V5.5 Course Completion** – *Huawei ICT Academy* (Nov 2026)  
+  `Certificate Code: 20261128003042`  
+  <img src="./Screenshot%202026-12-12%20125038.png" alt="HCIA Cloud Computing Certificate" width="450"/>
+
+- **Huawei ICT Competition 2026–2027 (Southern Africa – Cloud Track)** – *Certificate of Completion*
+
+---
+
+### 💻 Skills & Current Learning
+- **Cloud & Virtualization:** Huawei Cloud Computing, Virtualization Concepts
+- **Programming:** Python (Functions, Data Structures, File Handling), HTML/CSS
+- **Version Control:** Git & GitHub
